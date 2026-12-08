@@ -2939,6 +2939,22 @@
   "symbol": "DEDUSTFUND"
  },
  {
+  "address": "0:40ae631d6452aba5f8250af2811efaf7016e21ab1983b0fc5cc3344d9b1a0ce7",
+  "decimals": 9,
+  "description": "DENA is the token for Denaric, a mining crew game on Telegram. Players recruit workers and share each day's DENA rewards with their inviters.",
+  "image": "https://denaric.app/icon.png",
+  "name": "Denaric",
+  "social": [
+   "https://t.me/denaric_news",
+   "https://t.me/denaric_community",
+   "https://x.com/denaric_app"
+  ],
+  "symbol": "DENA",
+  "websites": [
+   "https://denaric.app"
+  ]
+ },
+ {
   "address": "0:4768a094c60f84aff884f87e54858ec2ae7930ce78904b914b4566c3ca5bc300",
   "description": "This token is a voice for promoting a healthy lifestyle and debunking myths in the fitness industry, medicine, and science. Let's make our token popular and actively bought and sold to spread the truth about the dangers of seed oils, microplastics, phytoestrogens, and oral contraceptives. Hail to Ray Peat and other independent scientists whose information is being canceled by big pharma and soy globalists! From Russia with LOVE! @deus_fit",
   "image": "https://lh3.googleusercontent.com/pw/AP1GczO6Sy736w9Ad-5SJaHJteaL9JmyHCa3sVk2xsVQyFgMtT2CK0wYfsmEVZTdQMwgkxQ1RLoH0Z1YlrqkYC43mDpEKS9wsmwAN08KkGs3LG01-mWx_Pj-t4ydsVg12rpsy6gaxR_U1Ky8061wY3TTCFLH=w640-h640-s-no-gm?authuser=0",
@@ -3469,11 +3485,10 @@
  },
  {
   "address": "0:f3ec0b5d5a7c97da18bd14edecbf26e05638b6218a7e39061e56504f469035b3",
-  "description": "VOLYA embodies the free will and carries the mission of DUROV further by pumping this legendary meme to the moon and benefit holders with much wanted high quality DUROV NFT Stickers for even more degen plays or nice profile pictures.",
-  "image": "https://volya.world/images/ss1.png",
-  "name": "DUROV RESISTANCE",
+  "description": "Pavel Durov\u2019s free will in action. Follow the white airplane.",
+  "image": "https://app.volya.world/images/volya-token.png",
+  "name": "VOLYA",
   "social": [
-   "https://t.me/durovresistancearmy",
    "https://t.me/volya_ton",
    "https://x.com/volya_ton"
   ],
@@ -5540,6 +5555,24 @@
   "symbol": "GiftKO",
   "websites": [
    "https://giftkocoin.up.railway.app"
+  ]
+ },
+ {
+  "address": "0:8507e3c5bbb32dea43666f6bd4b9d3beeeff8c398c6f4ed2b342c18a24af802c",
+  "description": "True gold on the TON blockchain. 5 billion at launch, no minting, mined in the Gold Gram Telegram app. Every transfer pays a 10% fee: 5% is burned and 5% goes to the holders' fund.",
+  "image": "https://goldgram.app/coin/goldgram-256.png",
+  "name": "GoldGram",
+  "social": [
+   "https://t.me/TheGoldGram",
+   "https://t.me/GoldGramX",
+   "https://t.me/TheGoldGrambot",
+   "https://t.me/GoldGramAgent",
+   "https://x.com/thegoldgram"
+  ],
+  "symbol": "GoldGram",
+  "websites": [
+   "https://goldgram.me",
+   "https://goldgram.app"
   ]
  },
  {
@@ -8678,6 +8711,21 @@
    "https://x.com/poolpepehold"
   ],
   "symbol": "PLPP"
+ },
+ {
+  "address": "0:a3d5c40a3855222579363513e20ca92941b18b49f733c88d8398286d3b23653f",
+  "description": "PULSAR (PLSR) is the coin of PULSAR, a mining game on Telegram: https://t.me/PulsarMinerBot",
+  "image": "https://pulsarmining.github.io/mining-app/plsr.png",
+  "name": "PULSAR",
+  "social": [
+   "https://t.me/PulsarMinerNews",
+   "https://t.me/PulsarMinerPayouts",
+   "https://t.me/PulsarMinerChat"
+  ],
+  "symbol": "PLSR",
+  "websites": [
+   "https://t.me/PulsarMinerBot"
+  ]
  },
  {
   "address": "0:9051b314a9c9ba358afa41d7c8977477484dbcc14a685f9d596bad38c7d0526c",
@@ -11980,18 +12028,19 @@
  },
  {
   "address": "0:89928f462604157349faca1b37a5924fd3e8393523c901c10102d7f007697c06",
-  "description": "UCB - \u044d\u0442\u043e \u0441\u0438\u043c\u0432\u043e\u043b \u043d\u0430\u0448\u0435\u0433\u043e \u043a\u0440\u0438\u043f\u0442\u043e-\u0431\u0440\u0430\u0442\u0441\u0442\u0432\u0430. \u041c\u044b \u0441\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0442\u0440\u0435\u0439\u0434\u0435\u0440\u043e\u0432 \u0438 \u043d\u043e\u0432\u0430\u0442\u043e\u0440\u043e\u0432, \u043e\u0431\u044a\u0435\u0434\u0438\u043d\u0435\u043d\u043d\u044b\u0445 \u0446\u0435\u043b\u044c\u044e \u043f\u043e\u043a\u043e\u0440\u0438\u0442\u044c \u043c\u0438\u0440 \u043a\u0440\u0438\u043f\u0442\u043e\u0432\u0430\u043b\u044e\u0442 \u0432\u043c\u0435\u0441\u0442\u0435",
-  "image": "https://bidask.finance/api/image/download/358f77ea7bd33d8ada403048f36c211a",
+  "description": "UCB - this is a symbol of our crypto brotherhood. We are a community of traders and innovators united by the goal of conquering the world of cryptocurrencies together",
+  "image": "https://raw.githubusercontent.com/2434027-source/2434027-source.github.io/refs/heads/main/Logo_UCB.jpg",
   "name": "United Crypto Boys",
   "social": [
    "https://t.me/United_Crypto_Boys",
    "https://t.me/unitedcryptoboyschat",
    "https://www.youtube.com/@UnitedCryptoBoys",
-   "https://x.com/UnitedCryptoBoy"
+   "https://x.com/UnitedCryptoBoy",
+   "https://www.instagram.com/unitedcryptoboys.ucb"
   ],
   "symbol": "UCB",
   "websites": [
-   "https://unitedcryptoboys.online"
+   "https://unitedcryptoboys.com"
   ]
  },
  {
@@ -13086,6 +13135,23 @@
    "https://zoich.xyz"
   ],
   "symbol": "ZOICH"
+ },
+ {
+  "address": "0:98f0b9c07ebd0d320c34486051912ca446e632e5f0a4aefbb84d4c6dfcef8547",
+  "decimals": 9,
+  "description": "Join our ZOMBIE MINER bot on Telegram to mine the ZOM coin and earn daily profits",
+  "image": "https://i.ibb.co/ch5N9v4B/IMG-20261110-190957-352.jpg",
+  "name": "ZOM",
+  "social": [
+   "https://t.me/ZOMBIE_MINER_bot",
+   "https://t.me/ZOMBI_UPDATE",
+   "https://t.me/ZOMBI_PAYMENTS",
+   "https://t.me/ZOMBI_COMMUNITY"
+  ],
+  "symbol": "ZOM",
+  "websites": [
+   "https://zombie-mine.vercel.app/"
+  ]
  },
  {
   "address": "0:54f5925daff803c9f6f6abb77be4ff36d53cea2b6d4049fd42247a7803154668",
