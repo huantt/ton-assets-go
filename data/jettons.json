@@ -194,6 +194,17 @@
   ]
  },
  {
+  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
+  "description": "got too deep into FISH, now I'm becoming a GHOST",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/b510e00b8e9ce25c393c8c39a6ccd9d3d487ba2f64affdc4233847d8502e2e7d.jpg",
+  "name": "Ghost",
+  "social": [
+   "https://t.me/ghost_on_ton",
+   "https://x.com/ghostonton"
+  ],
+  "symbol": "GHOST"
+ },
+ {
   "address": "0:5e9f1b4d4a61856d5f22707c57a525e4d8db6956cc9bf89134099b41bc803a1f",
   "description": "Telegram Gifts lotteries meet reward mechanics in a single token",
   "image": "https://i.ibb.co/7xNd4tt8/IMG-4487.png",
@@ -273,6 +284,17 @@
    "https://t.me/grok_with_ton"
   ],
   "symbol": "GWT"
+ },
+ {
+  "address": "0:268ffad000312ca840c4beb1a3fd9606383ba535de6e62a58f273bd5e7ee44ca",
+  "description": "Hana's DogFish (HDF)",
+  "image": "https://i.ibb.co/CKnfRGmn/Golden-HDF-Puppy-Coin.png",
+  "name": "Hana's DogFish",
+  "social": [
+   "https://t.me/Spider_Wealth",
+   "https://x.com/hdfonton"
+  ],
+  "symbol": "HDF"
  },
  {
   "address": "0:0fd2f0a8b86f4d387f57ed8f1dc6175fe9ef21734557508e73f302fe0bf8180b",
@@ -2546,6 +2568,19 @@
   ]
  },
  {
+  "address": "0:26d6da1a434d87d6b3a9905849161eedb18ba7a774b788f4ebf2c0f37a935399",
+  "description": "CoinPress is a community game token on TON. Press your prediction, place multi-bets with friends, and let automations settle the fun on-chain. CPRESS is not a wagering balance, deposit, share, or promise of winnings. No asset backing, fixed value, or redemption right is represented.",
+  "name": "CoinPress",
+  "social": [
+   "https://t.me/cpress_fun",
+   "https://x.com/cpress_fun"
+  ],
+  "symbol": "CPRESS",
+  "websites": [
+   "https://cpress.fun"
+  ]
+ },
+ {
   "address": "0:3dcfa2856edba2ad61f2a6358ee2937b5fc4e4138a4e40465354b075fd8bb161",
   "description": "Cryptid Token (CPT) serves as the utility token for the Cryptid Hunter ecosystem, powering key in-game mechanics and driving the token economy. As the foundational currency within Cryptid Hunter, CPT is integral to the progression of gameplay, providing players with essential resources such as energy recovery for battles. The Cryptid Token not only fuels the gameplay experience but is also designed to increase in value over time through strategic token usage and innovative tokenomics.",
   "image": "https://cryptid-hunter-mini.s3.eu-central-1.amazonaws.com/icons/token/cpt.png",
@@ -3024,6 +3059,21 @@
   "symbol": "D'F",
   "websites": [
    "https://dmitrys-friends.github.io/D-F"
+  ]
+ },
+ {
+  "address": "0:2683fbe1f3741956f1fb8e65783aa14b4e075843078794c604331bec6f147883",
+  "description": "Account deleted. Cat stayed. The ghost kitten of TON.",
+  "image": "https://deletedcat.com/assets/icon-256.png",
+  "name": "Deleted Ghost Cat",
+  "social": [
+   "https://t.me/deletedghostcat",
+   "https://t.me/deletedghostcatchat",
+   "https://x.com/deletedghostcat"
+  ],
+  "symbol": "DGC",
+  "websites": [
+   "https://deletedcat.com"
   ]
  },
  {
@@ -5941,6 +5991,30 @@
   ]
  },
  {
+  "address": "0:7d2868677743c0d349a5fde5d9a15ad0296adcc51bf734ddcb356a10a7f46a0d",
+  "decimals": 9,
+  "image": "https://fahwaofficial.github.io/images/logo-ifc.jpg?v=20261227",
+  "name": "IFZI",
+  "social": [
+   "https://t.me/fahwaofficial",
+   "https://x.com/fahwaofficial",
+   "https://www.instagram.com/fahwaofficial/",
+   "https://www.tiktok.com/@fahwaofficial",
+   "https://www.youtube.com/@fahwaofficial",
+   "https://soundcloud.com/fahwaofficial"
+  ],
+  "symbol": "IFZI",
+  "websites": [
+   "https://fahwaofficial.github.io/IFZI.html",
+   "https://open.spotify.com/artist/6qOw3MNO2ngGLW17HquCQK",
+   "https://music.apple.com/mx/artist/fahwa/1813073821",
+   "https://music.amazon.it/artists/B0F7RW3YL2/fahwa",
+   "https://fahwa.bandcamp.com/",
+   "https://genius.com/artists/Fahwa",
+   "https://musicbrainz.org/artist/85623249-de16-4582-ab32-a73b7aff093a"
+  ]
+ },
+ {
   "address": "0:164a5ad4f8e26525e31aed6243e467e83a0b808274dc06ae0aa395c21ce48ae9",
   "description": "Deployed from sTONks.",
   "image": "https://trueimages.ru/img/77/f1/2858c286.png",
@@ -6564,6 +6638,20 @@
    "https://lavetoken.com"
   ],
   "symbol": "LAVE"
+ },
+ {
+  "address": "0:6fc5532627ac548372c24e06344af919bece8e0c988e8b8062369140ee63aa52",
+  "description": "LAZY ROCK is a community meme token on TON with a Telegram Miner game. Launched on sTONks, traded on DeDust. Admin rights renounced (zero address), DeDust LP burned, team tokens locked with Raff Lock until 18 January 2027.",
+  "image": "https://img.stonks.cash/c6b8bdbd-0421-4196-9f03-b6a76750b874.png",
+  "name": "LAZY ROCK",
+  "social": [
+   "https://t.me/lazy_rock_token",
+   "https://t.me/LazyRockBuyBot"
+  ],
+  "symbol": "LAZYROCK",
+  "websites": [
+   "https://lazyrock.fun"
+  ]
  },
  {
   "address": "0:26a10a83cfac28049d5dbf0165d783c7743e8213779531de7c20d1512a9de7f5",
@@ -8589,6 +8677,20 @@
   "symbol": "PEW",
   "websites": [
    "https://pew.tg"
+  ]
+ },
+ {
+  "address": "0:26033b0cc9efe6a4fdf1fffc3708ca9c98c1edaf83d502c30e323fcda694e67b",
+  "description": "Plush Fish ($PFISH), a token with no grand mission other than looking cute. A soft blue fish on TON made for memes, good moods and a cozy community.",
+  "image": "https://coin-media.tonfeed.fun/launchpad/images/25413d890adca268dc029d34813622cef2dcb658690f770ba93f2205c42b6759.jpg",
+  "name": "Plush Fish",
+  "social": [
+   "https://t.me/plushfishton",
+   "https://x.com/plushfishton"
+  ],
+  "symbol": "PFISH",
+  "websites": [
+   "https://plushfish.skin/"
   ]
  },
  {
@@ -12376,6 +12478,21 @@
    "https://x.com/the_vertus"
   ],
   "symbol": "VERT"
+ },
+ {
+  "address": "0:ae82907ea35ff7d938e65fd81a1fccd2df2107404b193e2f323a016dab173703",
+  "description": "VEXA is the reward token of the VEXA ecosystem on TON. Complete tasks, participate in challenges and competitions, and earn VEXA rewards.",
+  "image": "https://i.postimg.cc/prVhmJsd/file-00000000e06c82089168bfd648cc0f67.png",
+  "name": "VEXA",
+  "social": [
+   "https://t.me/VEXA1coin",
+   "https://t.me/VEXA1coinBOT",
+   "https://x.com/VEXA1coin"
+  ],
+  "symbol": "VEXA",
+  "websites": [
+   "https://vexacoin.replit.app/"
+  ]
  },
  {
   "address": "0:3eef98fda0a790a6c88fc65d8e540358b01d029c6872fbfbbd6a04f0c32a3e1b",
@@ -22450,11 +22567,6 @@
   "address": "0:1807ab429dc9efb20b06c63b45129d72e8ac3f721e1ae6e73a9e00082c468f38",
   "name": "GiftHub",
   "symbol": "GH"
- },
- {
-  "address": "0:262a29e0167984257761c341ef47e96784fe04bb8fc124ef986e434c9b12d3c2",
-  "name": "Ghost on TON",
-  "symbol": "GHOST"
  },
  {
   "address": "0:0ef4754f730ba1898c253816ac9d90fc877c87f6611600889cc0d361e09d2121",
